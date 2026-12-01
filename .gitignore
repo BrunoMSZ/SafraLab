@@ -1,2 +1,8 @@
-venv
+venv/
 transform
+data/
+__pycache__/
+.env
+.ipynb_checkpoints/
+*.csv
+*.parquet
